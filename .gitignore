@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# Face data
+faces/*.jpg
+faces/*.png
+faces/*.npy
+faces/embeddings.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build artifacts
+*.apk
+*.aab
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
